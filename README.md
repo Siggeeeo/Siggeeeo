@@ -60,12 +60,8 @@ return Siggeeeo
 ### 📊 Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Siggeeeo&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=6e00ff&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Siggeeeo&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=6e00ff&text_color=c9d1d9" />
   <img height="170" src="https://streak-stats.demolab.com?user=Siggeeeo&theme=tokyonight&hide_border=true&background=0d1117&ring=6e00ff&fire=00e5ff&currStreakLabel=00e5ff" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Siggeeeo&bg_color=0d1117&color=00e5ff&line=6e00ff&point=ffffff&area=true&area_color=6e00ff&hide_border=true&custom_title=Grind%20Graph" width="100%" />
 </p>
 
 ### 🐍 Eating my commits
